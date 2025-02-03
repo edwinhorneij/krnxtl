@@ -352,6 +352,11 @@ sass@^1.83.4:
   optionalDependencies:
     "@parcel/watcher" "^2.4.1"
 
+simpledotcss@^2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/simpledotcss/-/simpledotcss-2.3.3.tgz#02d13bfa9ea5631213635ea1ad5cdee8c7d29723"
+  integrity sha512-nZsnZQK0mOxDjhG2LXAQaHBGfDHQvOIrNz8w8oACDq+wZniw9IPzbYKfTWjQy7zxaqJ89W1Yq1uhFzTz/i9kwA==
+
 "source-map-js@>=0.6.2 <2.0.0":
   version "1.2.1"
   resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.2.1.tgz#1ce5650fddd87abc099eda37dcff024c2667ae46"
