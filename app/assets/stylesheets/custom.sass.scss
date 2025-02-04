@@ -1,5 +1,4 @@
 body {
-  display: block;
   header {
     display: flex;
     align-items: center;
@@ -8,5 +7,9 @@ body {
     h1 {
       margin: 0 0 0 1rem;
     }
+  }
+
+  footer {
+    grid-column: 1 / -1;
   }
 }
