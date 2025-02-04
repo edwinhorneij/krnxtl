@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_02_03_215246) do
+ActiveRecord::Schema[8.0].define(version: 2025_02_04_230044) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -22,6 +22,15 @@ ActiveRecord::Schema[8.0].define(version: 2025_02_03_215246) do
     t.datetime "updated_at", null: false
     t.index ["post_id"], name: "index_comments_on_post_id"
     t.index ["user_id"], name: "index_comments_on_user_id"
+  end
+
+  create_table "links", force: :cascade do |t|
+    t.bigint "user_id", null: false
+    t.bigint "friend_id", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["friend_id"], name: "index_links_on_friend_id"
+    t.index ["user_id"], name: "index_links_on_user_id"
   end
 
   create_table "posts", force: :cascade do |t|
@@ -55,6 +64,8 @@ ActiveRecord::Schema[8.0].define(version: 2025_02_03_215246) do
 
   add_foreign_key "comments", "posts"
   add_foreign_key "comments", "users"
+  add_foreign_key "links", "users"
+  add_foreign_key "links", "users", column: "friend_id"
   add_foreign_key "posts", "users"
   add_foreign_key "sessions", "users"
 end

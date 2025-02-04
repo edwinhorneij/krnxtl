@@ -3,4 +3,11 @@ class User < ApplicationRecord
   has_many :sessions, dependent: :destroy
 
   normalizes :email_address, with: ->(e) { e.strip.downcase }
+
+  has_many :links, dependent: :destroy, inverse_of: :user
+  has_many :friends, through: :links, inverse_of: :user
+
+  has_many :posts, dependent: :destroy, inverse_of: :user
+  has_many :comments, dependent: :destroy, inverse_of: :user
+  
 end
