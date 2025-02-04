@@ -1,4 +1,4 @@
-class PostsController < ApplicationController
+class PostsController < BaseController
   before_action :set_post, only: %i[ show edit update destroy ]
 
   # GET /posts or /posts.json

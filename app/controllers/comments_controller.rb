@@ -1,4 +1,4 @@
-class CommentsController < ApplicationController
+class CommentsController < BaseController
   before_action :set_comment, only: %i[ show edit update destroy ]
 
   # GET /comments or /comments.json
