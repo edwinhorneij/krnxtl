@@ -13,7 +13,7 @@ Rails.application.routes.draw do
   root "posts#index"
 
   resource :session
-  resources :passwords, param: :token
+  resources :passwords, only: %i[ new create edit update ], param: :token
 
   shallow do
     resources :users, except: :index do
