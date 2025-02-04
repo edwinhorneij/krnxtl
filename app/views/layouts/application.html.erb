@@ -25,8 +25,8 @@
 
 <body>
 <header>
-  <div>Krnxtl</div>
-  <div>The antisocial network</div>
+  <%= tag.h1 "krnxtl" %>
+  <%= tag.p "The antisocial network" %>
 </header>
 
 <main>
@@ -34,7 +34,7 @@
 </main>
 
 <footer>
-
+  <%= tag.p raw("&copy; #{Time.now.strftime("%Y")} krnxtl") %>
 </footer>
 </body>
 </html>
