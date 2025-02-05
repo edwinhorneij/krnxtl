@@ -10,6 +10,6 @@
 
 User.create(
   [
-    {first_name: "Edwin", last_name: "Horneij", email_address: "edwinhorneij@outlook.com", password: "123456", password_confirmation: "123456"},
-    {first_name: "Edwin", last_name: "Horneij", email_address: "ed_horneij@yahoo.com", password: "123456", password_confirmation: "123456"}
+    { first_name: "Edwin", last_name: "Horneij", email_address: "edwinhorneij@outlook.com", password: "123456", password_confirmation: "123456" },
+    { first_name: "Edwin", last_name: "Horneij", email_address: "ed_horneij@yahoo.com", password: "123456", password_confirmation: "123456" }
   ])
