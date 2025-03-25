@@ -342,9 +342,9 @@ readdirp@^4.0.1:
   integrity sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==
 
 sass@^1.83.4:
-  version "1.85.1"
-  resolved "https://registry.yarnpkg.com/sass/-/sass-1.85.1.tgz#18ab0bb48110ae99163778f06445b406148ca0d5"
-  integrity sha512-Uk8WpxM5v+0cMR0XjX9KfRIacmSG86RH4DCCZjLU2rFh5tyutt9siAXJ7G+YfxQ99Q6wrRMbMlVl6KqUms71ag==
+  version "1.86.0"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-1.86.0.tgz#f49464fb6237a903a93f4e8760ef6e37a5030114"
+  integrity sha512-zV8vGUld/+mP4KbMLJMX7TyGCuUp7hnkOScgCMsWuHtns8CWBoz+vmEhoGMXsaJrbUP8gj+F1dLvVe79sK8UdA==
   dependencies:
     chokidar "^4.0.0"
     immutable "^5.0.2"
@@ -353,9 +353,9 @@ sass@^1.83.4:
     "@parcel/watcher" "^2.4.1"
 
 simpledotcss@^2.3.3:
-  version "2.3.4"
-  resolved "https://registry.yarnpkg.com/simpledotcss/-/simpledotcss-2.3.4.tgz#0a48b8f69b9b7bc20fd0e11116f41cd30a56d172"
-  integrity sha512-ybCUVbOQ/GUUpzQfcfIElvDSHY1EJCb9I+icVxiSZpjn71QXeiEQT/Whqbi3AOScYaM97IAWEUpxY1kCI/PH8A==
+  version "2.3.5"
+  resolved "https://registry.yarnpkg.com/simpledotcss/-/simpledotcss-2.3.5.tgz#3b9f8b9ddd071c8840ab5a282bd8cc366ccd3cb7"
+  integrity sha512-hMpSAIrC6Zfrkgf/3cp2yAWKwql3+IZkwFlhuqlX2dS/aecCazrz2YrN8/6tJY3SYW1rP0Nm5GexHijZ+79f7A==
 
 "source-map-js@>=0.6.2 <2.0.0":
   version "1.2.1"
