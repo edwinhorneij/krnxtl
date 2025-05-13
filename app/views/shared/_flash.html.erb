@@ -1,0 +1,8 @@
+<%= tag.div id: "flash-container" do %>
+  <% flash.each do |key, value| %>
+    <%= tag.div class: "#{flash_class(key)} fade" do %>
+      <%= value %>
+    <% end %>
+  <% end %>
+<% end %>
+<% flash.clear %>
