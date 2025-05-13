@@ -4,13 +4,12 @@
   "devDependencies": {},
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets",
-    "build:css": "sass ./app/assets/stylesheets/application.sass.scss:./app/assets/builds/application.css --no-source-map --load-path=node_modules"
+    "build:css": "sass ./app/assets/stylesheets/public/application.sass.scss:./app/assets/builds/public/application.css ./app/assets/stylesheets/admin/application.sass.scss:./app/assets/builds/admin/application.css --no-source-map --load-path=node_modules"
   },
   "dependencies": {
     "@hotwired/stimulus": "^3.2.2",
     "@hotwired/turbo-rails": "^8.0.12",
     "esbuild": "^0.25.0",
-    "sass": "^1.83.4",
-    "simpledotcss": "^2.3.3"
+    "sass": "^1.83.4"
   }
 }

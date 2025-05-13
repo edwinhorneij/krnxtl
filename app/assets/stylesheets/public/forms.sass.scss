@@ -1,0 +1,62 @@
+/* Forms */
+input[type="submit"], button, a.button {
+  display: inline-block;
+  border: none;
+  padding: .5rem 1rem;
+  margin-right: .5rem;
+  font-size: 1rem;
+  line-height: 1.25rem;
+}
+
+input[type="submit"]:hover, button:hover, a.button:hover {
+  cursor: pointer;
+}
+
+.button-standard {
+  background: saddlebrown;
+  color: white;
+}
+
+.button-standard:hover {
+  background: tan;
+  color: white;
+}
+
+.button-cancel {
+  background: #ccc;
+  color: black;
+}
+
+.button-cancel:hover {
+  background: #e4e4e4;
+}
+
+div.field {
+  width: 90%;
+  margin-bottom: 1rem;
+
+  label {
+    display: block;
+    margin-bottom: .25rem;
+    font-size:.85rem;
+  }
+
+  input[type="text"], input[type="email"], input[type="password"], input[type="number"],
+  input[type="file"], textarea {
+    border: 1px solid #ccc;
+    padding: .5rem;
+    width: 100%;
+  }
+
+  textarea {
+    height: 10rem;
+  }
+}
+
+div.checkbox-field {
+  label {
+    display: inline;
+    margin-bottom: 0;
+    vertical-align: baseline;
+  }
+}

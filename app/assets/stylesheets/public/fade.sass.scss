@@ -1,0 +1,17 @@
+/* To fade out elements */
+.fade {
+  opacity: 1;
+  max-height: 3000px;
+  transition:
+          opacity 1s ease-in-out,
+          max-height 1s ease-in-out,
+          margin 1s ease-in-out,
+          padding 1s ease-in-out;
+}
+
+.invisible {
+  opacity: 0;
+  max-height: 0;
+  margin: 0;
+  padding: 0 !important;
+}

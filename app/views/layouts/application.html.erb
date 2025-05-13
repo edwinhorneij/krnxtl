@@ -17,16 +17,21 @@
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/icon.png">
 
-  <%# Includes all stylesheet files in app/assets/stylesheets %>
-  <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+  <%= stylesheet_link_tag "public/application", "data-turbo-track": "reload" %>
   <%= javascript_include_tag "application", "data-turbo-track": "reload", type: "module" %>
-  <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
 </head>
 
 <body>
 <header>
-  <%= tag.h1 "krnxtl" %>
-  <%= tag.p "The antisocial network" %>
+  <nav>
+    <ul>
+      <li><%= link_to "krnxtl", root_path %></li>
+    </ul>
+
+    <ul id="sign-out-form-container">
+      <li><%= button_to "Sign Out", session_path, method: :delete, form: { id: "sign-out-form" } %></li>
+    </ul>
+  </nav>
 </header>
 
 <main>
