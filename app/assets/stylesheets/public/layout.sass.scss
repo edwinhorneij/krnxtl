@@ -67,6 +67,13 @@ body {
 
   > footer {
     margin-top: auto;
+    padding: .65rem;
+
+    p {
+      text-align: center;
+      font-size: 0.8rem;
+      color: $color-light;
+    }
   }
 
 }

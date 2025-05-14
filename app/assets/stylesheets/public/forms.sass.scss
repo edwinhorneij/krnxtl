@@ -24,7 +24,7 @@ input[type="submit"]:hover, button:hover, a.button:hover {
 }
 
 .button-cancel {
-  background: #ccc;
+  background: $color-light;
   color: black;
 }
 
@@ -44,7 +44,7 @@ div.field {
 
   input[type="text"], input[type="email"], input[type="password"], input[type="number"],
   input[type="file"], textarea {
-    border: 1px solid #ccc;
+    border: 1px solid $color-light;
     padding: .5rem;
     width: 100%;
   }
