@@ -1,3 +1,5 @@
+@use "variables.sass.scss" as *;
+
 body {
   display: flex;
   flex-direction: column;
@@ -35,14 +37,14 @@ body {
             button {
               background: none;
               border: none;
-              color: saddlebrown;
+              color: $color-primary;
               cursor: pointer;
               font-size: 1rem;
               padding: 0;
             }
 
             button:hover {
-              color: gray;
+              color: $color-secondary;
               text-decoration: underline;
             }
           }
@@ -67,14 +69,4 @@ body {
     margin-top: auto;
   }
 
-}
-
-a {
-  color: saddlebrown;
-  text-decoration: none;
-}
-
-a:hover {
-  color: gray;
-  text-decoration: underline;
 }
