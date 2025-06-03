@@ -23,15 +23,17 @@
 
 <body>
 <header>
-  <nav>
-    <ul>
-      <li><%= link_to "krnxtl", root_path %></li>
-    </ul>
+  <%= tag.nav do %>
+    <%= tag.ul do %>
+      <%= tag.li link_to("krnxtl", root_path) %>
+    <% end %>
 
-    <ul id="sign-out-form-container">
-      <li><%= button_to "Sign Out", session_path, method: :delete, form: { id: "sign-out-form" } %></li>
-    </ul>
-  </nav>
+    <% if Current.user %>
+      <%= tag.ul id: "sign-out-form-container" do %>
+        <%= tag.li button_to("Sign Out", session_path, method: :delete, form: { id: "sign-out-form" }) %>
+      <% end %>
+    <% end %>
+  <% end %>
 </header>
 
 <main>
