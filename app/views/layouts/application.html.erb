@@ -22,7 +22,7 @@
 </head>
 
 <body>
-<header>
+<%= tag.header do %>
   <%= tag.nav do %>
     <%= tag.ul do %>
       <%= tag.li link_to("krnxtl", root_path) %>
@@ -34,15 +34,15 @@
       <% end %>
     <% end %>
   <% end %>
-</header>
+<% end %>
 
-<main>
+<%= tag.main do %>
   <%= render partial: "shared/flash" %>
   <%= yield %>
-</main>
+<% end %>
 
-<footer>
+<%= tag.footer do %>
   <%= tag.p raw("&copy; #{Time.now.strftime("%Y")} krnxtl") %>
-</footer>
+<% end %>
 </body>
 </html>

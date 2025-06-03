@@ -1,20 +1,22 @@
-<%= tag.h1 "Sign In" %>
+<%= tag.div class: "session-form-wrapper" do %>
+  <%= tag.h1 "Sign In" %>
 
-<%= form_with url: session_path do |form| %>
-  <%= tag.div class: "field" do %>
-    <%= form.label :email_address %>
-    <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username", value: params[:email_address] %>
+  <%= form_with url: session_path do |form| %>
+    <%= tag.div class: "field" do %>
+      <%= form.label :email_address %>
+      <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username", value: params[:email_address] %>
+    <% end %>
+
+    <%= tag.div class: "field" do %>
+      <%= form.label :password %>
+      <%= form.password_field :password, required: true, autocomplete: "current-password", maxlength: 72 %>
+    <% end %>
+
+    <%= tag.div class: "field" do %>
+      <%= form.submit "Sign in", class: "button button-standard" %>
+    <% end %>
   <% end %>
 
-  <%= tag.div class: "field" do %>
-    <%= form.label :password %>
-    <%= form.password_field :password, required: true, autocomplete: "current-password", maxlength: 72 %>
-  <% end %>
-
-  <%= tag.div class: "field" do %>
-    <%= form.submit "Sign in", class: "button button-standard" %>
-  <% end %>
+  <%= tag.p link_to("Forgot password?", new_password_path) %>
+  <%= tag.p link_to("Sign up", new_user_path) %>
 <% end %>
-
-<%= tag.p link_to("Forgot password?", new_password_path) %>
-<%= tag.p link_to("Sign up", new_user_path) %>
