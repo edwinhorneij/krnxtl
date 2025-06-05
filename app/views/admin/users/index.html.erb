@@ -1,0 +1,30 @@
+<% content_for :title, "Users" %>
+
+<%= tag.h1 "Users" %>
+
+<%= tag.table do %>
+  <%= tag.thead do %>
+    <%= tag.tr do %>
+      <%= tag.th "Name" %>
+      <%= tag.th "Email" %>
+      <%= tag.th "Last Sign In" %>
+      <%= tag.th "Status" %>
+      <%= tag.th nil, class: "actions" %>
+    <% end %>
+  <% end %>
+
+  <%= tag.tbody do %>
+    <% @users.each do |user| %>
+      <%= tag.tr do %>
+        <%= tag.td user.full_name %>
+        <%= tag.td user.email_address %>
+        <%= tag.td "" %>
+        <%= tag.td user.kept? ? "Active" : "Inctive" %>
+        <%= tag.td class: "actions" do %>
+          <%= user.discarded? %> |
+          <%= user.kept? %>
+        <% end %>
+      <% end %>
+    <% end %>
+  <% end %>
+<% end %>

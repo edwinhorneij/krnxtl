@@ -22,4 +22,16 @@ Rails.application.routes.draw do
       end
     end
   end
+
+  namespace :admin do
+
+    concern :deactivatable do
+      patch :deactivate, on: :member
+      patch :reactivate, on: :member
+    end
+
+    root "users#index"
+
+    resources :users, concerns: :deactivatable
+  end
 end
