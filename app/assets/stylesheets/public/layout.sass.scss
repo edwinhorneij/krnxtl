@@ -27,12 +27,12 @@ body {
         }
       }
 
-      ul#sign-out-form-container {
+      ul#my-account-container {
         li {
           margin-right: 0;
 
           #sign-out-form {
-            display: inline;
+            //display: inline;
 
             button {
               background: none;
@@ -49,6 +49,54 @@ body {
             }
           }
         }
+      }
+
+      .dropdown {
+        position: relative;
+        padding: 0 1rem;
+        min-width: 10rem;
+      }
+
+      /* Style the dropdown button */
+      .dropdown-control {
+        display: inline-block;
+        width: 100%;
+        /* background-color: #4CAF50;
+        color: white;
+        padding: 16px;
+        font-size: 16px; */
+        border: none;
+        cursor: pointer;
+      }
+
+      /* Dropdown content */
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        width: 100%;
+      }
+
+      /* Links inside dropdown content */
+      .dropdown-content a,
+      .dropdown-content form {
+        display: block;
+        padding: .5rem 1rem;
+      }
+
+      /* Change color of dropdown links on hover */
+      .dropdown-content a:hover {
+        background-color: #f1f1f1
+      }
+
+      /* Show the dropdown content on hover */
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+
+      /* Change background color of dropdown button on hover */
+      .dropdown:hover .dropdown-control {
+        background-color: lightgray;
       }
     }
 
