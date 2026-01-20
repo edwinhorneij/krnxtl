@@ -381,6 +381,7 @@ DEPENDENCIES
   cssbundling-rails
   debug
   discard (~> 1.4)
+  dotenv
   jbuilder
   jsbundling-rails
   kamal
