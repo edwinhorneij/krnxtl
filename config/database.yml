@@ -83,7 +83,7 @@ production:
     <<: *default
     host: krnxtl-db
     database: krnxtl_production
-    username: krnxtl
+    username: root
     password: <%= ENV["POSTGRES_PASSWORD"] %>
   cache:
     <<: *primary_production
