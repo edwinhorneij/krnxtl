@@ -81,9 +81,10 @@ test:
 production:
   primary: &primary_production
     <<: *default
+    host: krnxtl-db
     database: krnxtl_production
     username: krnxtl
-    password: <%= ENV["KRNXTL_DATABASE_PASSWORD"] %>
+    password: <%= ENV["POSTGRES_PASSWORD"] %>
   cache:
     <<: *primary_production
     database: krnxtl_production_cache
