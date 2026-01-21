@@ -96,7 +96,7 @@ builder:
 #   user: app
 
 # Use accessory services (secrets come from .kamal/secrets).
-accessories:
+# accessories:
 #   db:
 #     image: mysql:8.0
 #     host: 192.168.0.2
@@ -118,17 +118,18 @@ accessories:
 #     port: 6379
 #     directories:
 #       - data:/data
-   db:
-     image: postgres:16
-     host: 137.184.84.102
-     port: 5433
-     env:
-       clear:
-         POSTGRES_USER: "root"
-         POSTGRES_DB: "krnxtl_production"
-       secret:
-         - POSTGRES_PASSWORD
-     files:
-       - db/production_setup.sql:/docker-entrypoint-initdb.d/setup.sql
-     directories:
-       - data:/var/lib/postgresql/data
+accessories:
+  db:
+    image: postgres:16
+    host: 137.184.84.102
+    port: 5433
+    env:
+      clear:
+        POSTGRES_USER: "root"
+        POSTGRES_DB: "krnxtl_production"
+      secret:
+        - POSTGRES_PASSWORD
+    files:
+      - db/production_setup.sql:/docker-entrypoint-initdb.d/setup.sql
+    directories:
+      - data:/var/lib/postgresql/data
