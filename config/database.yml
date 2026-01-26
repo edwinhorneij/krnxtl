@@ -81,7 +81,7 @@ test:
 production:
   primary: &primary_production
     <<: *default
-    host: edwinhorneij-db
+    host: krnxtl-db
     database: krnxtl_production
     username: root
     password: <%= ENV["POSTGRES_PASSWORD"] %>
