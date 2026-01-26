@@ -81,11 +81,10 @@ test:
 production:
   primary: &primary_production
     <<: *default
-    host: krnxtl-db
+    host: edwinhorneij-db
     database: krnxtl_production
     username: root
     password: <%= ENV["POSTGRES_PASSWORD"] %>
-    port: 5432
   cache:
     <<: *primary_production
     database: krnxtl_production_cache
