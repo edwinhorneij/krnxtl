@@ -1,7 +1,9 @@
 {
   "name": "app",
   "private": true,
-  "devDependencies": {},
+  "devDependencies": {
+    "esbuild": ">=0.28.1"
+  },
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets",
     "build:css": "sass ./app/assets/stylesheets/public/application.sass.scss:./app/assets/builds/public/application.css ./app/assets/stylesheets/admin/application.sass.scss:./app/assets/builds/admin/application.css --no-source-map --load-path=node_modules"
@@ -9,7 +11,6 @@
   "dependencies": {
     "@hotwired/stimulus": "^3.2.2",
     "@hotwired/turbo-rails": "^8.0.12",
-    "esbuild": ">=0.28.1",
     "sass": "^1.83.4"
   }
 }
